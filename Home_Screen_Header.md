@@ -1,5 +1,3 @@
-flowchart TD
-
 A([Start]) --> B[User Accesses Home Screen]
 
 B --> C[System Validates Permissions & Configuration]
